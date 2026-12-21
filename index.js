@@ -1,8 +1,17 @@
 {
-const heading = document.getElementById('headContainer');
-const card = document.getElementById('card');
-const demo = document.getElementById('demo');
+  const heading = document.getElementById('headContainer');
+  const card = document.getElementById('card');
+  const demo = document.getElementById('demo');
 
+  const btn = document.getElementsByTagName('button');
+  const nav = document.getElementById('nav');
+  const home = document.getElementById("home");
+  home.addEventListener('click', () => {
+ nav.style.display="block"
+    nav.style.width = "100%"
+    nav.style.display="flex"
+  });
+ 
 
 const contact = document.getElementById('contact');
 const objective = document.getElementById('objective');
@@ -14,7 +23,8 @@ const languages = document.getElementById('language');
 const hobbies = document.getElementById('hobbies');
 const references = document.getElementById('references');
 
- 
+  const date = document.getElementById("dateText").innerHTML = new Date().toDateString();
+
 
 
 // Event listeners for each section
@@ -22,6 +32,7 @@ contact.addEventListener('click', () => {
   card.style.display = 'block';
   card.style.alignContent = 'center';
   heading.style.display = "none";
+  nav.style.display = "none";
   demo.innerHTML = `
   <h2>Contact Information</h2>
   <p>Address: 9No Lakkhyarchar, Chakaria, Cox's Bazar</p>
@@ -35,6 +46,7 @@ contact.addEventListener('click', () => {
 objective.addEventListener('click', () => {
   card.style.display = 'block';
   card.style.alignContent = 'center';
+  nav.style.display = "none";
   demo.innerHTML = `
   <h2>Objective</h2>
   <p>I am a recent marketing graduate with a strong foundation in branding, and market research. Passionate 
@@ -45,6 +57,7 @@ every project. I’m eager to contribute to innovative teams where I can grow an
 experience.addEventListener('click', () => {
   card.style.display = 'block';
   card.style.alignContent = 'center';
+  nav.style.display = "none";
   demo.innerHTML = `
   <h2>Experience:</h2>
   <h3>Marketing Executive:</h3><br>
@@ -79,6 +92,7 @@ Recognized for thought leadership and in-depth analysis by multiple publication.
 education.addEventListener('click', () => {
   card.style.display = 'block';
   card.style.alignContent = 'center';
+  nav.style.display = "none";
   demo.innerHTML = `
   <h2>Education</h2>
 <ul>
@@ -94,6 +108,7 @@ completion : 2015</b></li>
 skills.addEventListener('click', () => {
   card.style.display = 'block';
   card.style.alignContent = 'center';
+  nav.style.display = "none";
   demo.innerHTML = `
   <h2>Professional Skills</h2><br>
   <ul>
@@ -122,6 +137,7 @@ skills.addEventListener('click', () => {
 activities.addEventListener('click', () => {
   card.style.display = 'block';
   card.style.alignItems = 'center';
+  nav.style.display = "none";
   demo.innerHTML = `
   <h2>Extracurricular Activities</h2><br>
   <p><b>Cox's Bazar Student’s Forum, IU </b> Joint Secretary <br>
@@ -143,6 +159,7 @@ A voluntary organization aimed at helping young people develop their skills.
 awards.addEventListener('click', () => {
   card.style.display = 'block';
   card.style.alignContent = 'center';
+  nav.style.display = "none";
   demo.innerHTML = `
   <h2>Awards & Achievements</h2>
   <ul>
@@ -156,6 +173,7 @@ awards.addEventListener('click', () => {
 languages.addEventListener('click', () => {
   card.style.display = 'block';
   card.style.alignContent = 'center';
+  nav.style.display = "none";
   demo.innerHTML = `
   <h2>Languages</h2>
   <ul>
@@ -171,6 +189,7 @@ references.addEventListener('click', () => {
   card.style.display = 'block';
   card.style.alignContent = 'center';
   demo.style.textAlign = 'center';
+  nav.style.display = "none";
   demo.innerHTML = `
   <h2>References</h2><br>
   <p><b>Md. Sadiqul Azad</b><br>

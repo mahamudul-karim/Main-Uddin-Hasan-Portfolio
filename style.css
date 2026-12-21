@@ -20,6 +20,20 @@ background: -moz-linear-gradient(to right, #a6e77d, #75bfdf);
   align-items: center;
   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman',
 }
+#mainContainer img{
+ width: 30px;
+ height: 30xp;
+}
+
+#date p{
+  font-size: 1.5rem;
+  font-weight: bold;
+  /* color: rgb(235, 195, 84); */
+  border: solid 2px black;
+  padding: 5px;
+  border-radius: 10px;
+  margin-left: 20px;
+}
 
 /* Header */
 #headContainer{
@@ -45,6 +59,10 @@ margin-top: -10px;
 padding: 20px;
 font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+#home{
+  display: inline-block;
 }
 /* Navigation */
 #nav{
@@ -78,8 +96,10 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 #card{
   width: 80%;
   height: 80%;
-  margin-top: 10px;
-  margin: auto auto 10px auto; 
+  margin-left: 10%;
+margin-top: 10px;
+margin-bottom: 10px;
+justify-content: center;
   padding: 20px;
   align-content: center;
   background-color: #f9f9f9;
@@ -115,15 +135,22 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 750px) {
   #mainContainer{
     flex-direction: column;
     align-items: center;
   }
-  #headContainer img{
-    width: 40%;
-    height: 40%;
+  #headContainer #heading{
+    font-size: 1rem;
   }
+    #headContainer .date1{
+    font-size: 1rem;
+  }
+  #headContainer img{
+    width: 25%;
+    height: 25%;
+  }
+
   #nav{
     flex-direction: column;
     gap: 10px;
@@ -132,6 +159,17 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
     margin-top: 10px;
     padding: 20px;
     align-content: center;
+  }
+   #home{
+    display: block;
+    width: 40px;
+    
+  }
+  #home:hover{
+    cursor:pointer;
+  }
+  #nav{
+    display: none;
   }
   #card h2 p{
    font-size: 0.6rem;
