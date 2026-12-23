@@ -202,7 +202,7 @@ justify-content: center;
   #mainContainer{
     display: flex;
     flex-direction: column;
-    align-items: center;
+    /* align-items: center; */
   }
   #mainContainer img{
     width: 40%;
@@ -222,11 +222,46 @@ justify-content: center;
     align-content: center;
   }
   #card{
-  font-size: 0.6rem;
+  font-size: 0.8rem;
     padding: 20px;
-     width: 60%;
+     width: 80%;
     text-align: center;
     /* align-items: center; */
+
+  }
+  
+}
+
+@media screen and (max-width:250px) {
+  #mainContainer{
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+  }
+  #mainContainer img{
+    width: 40%;
+    height: 40%;
+  }
+  #mainContainer h1{
+    font-size: 2rem;
+  }
+  #nav{
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  
+    overflow:scroll;
+    margin-top: 10px;
+    padding: 20px;
+    align-content: center;
+  }
+  #card{
+  font-size: 0.8rem;
+    padding: 20px;
+     width: 80%;
+    text-align: center;
+    /* align-items: center; */
+/* margin-left: 20px; */
 
   }
   
