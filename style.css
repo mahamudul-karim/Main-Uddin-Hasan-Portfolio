@@ -5,6 +5,8 @@
   padding: 0;
   box-sizing: border-box;
 background: -moz-linear-gradient(to right, #a6e77d, #75bfdf); 
+
+text-decoration: none;
 }
 #mainContainer{
   width: 100%;
@@ -29,7 +31,7 @@ background: -moz-linear-gradient(to right, #a6e77d, #75bfdf);
   font-size: 1.5rem;
   font-weight: bold;
   /* color: rgb(235, 195, 84); */
-  border: solid 2px black;
+  border: solid 1px rgb(234, 238, 194);
   padding: 5px;
   border-radius: 10px;
   margin-left: 20px;
@@ -42,7 +44,8 @@ background: -moz-linear-gradient(to right, #a6e77d, #75bfdf);
 display: flex;
  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 
-   background-image: linear-gradient(to right, #a6e77d, #75bfdf);
+   background-image: linear-gradient(to right, #a0c48b, #75bfdf, #ae8d8d);
+
 }
 #headContainer img{
   width: 20%;
@@ -53,6 +56,7 @@ display: flex;
 #headContainer, h1{
   font-size: 3.5rem;
   color: #3b3a37;
+  /* color: white; */
 text-align: center;
 align-items: center;
 margin-top: -10px;
@@ -63,28 +67,31 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 
 #home{
   display: inline-block;
+  cursor: pointer;
 }
 /* Navigation */
 #nav{
   display: flex;
   justify-content: center;
   gap: 10px;
-  padding: 20px;
+  padding: 10px;
   margin-bottom: 10px;
   background-color: #d1d1d1;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
   margin-top: 10px;
-   background-image: linear-gradient(to right, #b8ea9a, #b4d7e6, #f9f9f9);
+   /* background-image: linear-gradient(to right, #b8ea9a, #b4d7e6, #f9f9f9); */
+      background-image: linear-gradient(to right, #3d682f, #5c5f60, #988e8e);
+   color: white;
 }
 #nav button{
   /* background-color: #f2c0c0; */
    background-image: linear-gradient(to right, #b8ea9a, #b4d7e6, #f9f9f9);
   border: none;
   border-radius: 5px;
-  font-size: 1.2rem;
+  font-size: 1rem;
   font-weight: bold;
   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-  padding: 10px 20px;
+  padding: 10px 10px;
   cursor: pointer;
    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 }
@@ -106,8 +113,8 @@ justify-content: center;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
   display:none;
   text-align:justify;
-  text-shadow: rgb(71, 53, 53) 2px 2px 4px;
-  font-size: 1rem;
+  text-shadow: rgb(53, 53, 53) 2px 2px 4px;
+  font-size: 1.2rem;
   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
      background-image: linear-gradient(to right, #b8ea9a, #b4d7e6, #f9f9f9);
      border-radius: 20px;
@@ -131,7 +138,8 @@ justify-content: center;
   font-weight: bold;
   background-color: #d1d1d1;
   box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.5);
-   background-image: linear-gradient(to right, #b8ea9a, #b4d7e6, #f9f9f9);
+   background-image: linear-gradient(to right, #3d682f, #5c5f60, #988e8e);
+   color: white;
 }
 
 
@@ -182,6 +190,7 @@ justify-content: center;
   #card{
     height: 80%;
     margin-top: 10px;
+    font-size: 1rem;
   }
 }
 @media screen and (max-width:450px) {
