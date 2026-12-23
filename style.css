@@ -145,8 +145,11 @@ justify-content: center;
 
 @media screen and (max-width: 750px) {
   #mainContainer{
+    display: flex;
     flex-direction: column;
-    align-items: center;
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* width: 100vh; */
   }
   #headContainer #heading{
     font-size: 1rem;
@@ -182,19 +185,22 @@ justify-content: center;
   #card h2 p{
    font-size: 0.6rem;
     padding: 20px;
-    width: 80%;
+  
     text-align: justify;
     align-items: center;
 
   }
   #card{
-    height: 80%;
-    margin-top: 10px;
-    font-size: 1rem;
+   font-size: 0.6rem;
+    padding: 20px;
+     width: 80%;
+    text-align: center;
+    align-items: center;
   }
 }
 @media screen and (max-width:450px) {
   #mainContainer{
+    display: flex;
     flex-direction: column;
     align-items: center;
   }
@@ -216,11 +222,11 @@ justify-content: center;
     align-content: center;
   }
   #card{
-   font-size: 0.6rem;
+  font-size: 0.6rem;
     padding: 20px;
-    width: 100%;
+     width: 60%;
     text-align: center;
-    align-items: center;
+    /* align-items: center; */
 
   }
   
