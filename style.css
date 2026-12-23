@@ -66,6 +66,7 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
 #home{
+ 
   display: inline-block;
   cursor: pointer;
   padding: 10px;
@@ -73,6 +74,7 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 #home img{
   padding: 8px;
+  width: 60px;
 }
 /* Navigation */
 #nav{
