@@ -68,6 +68,8 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 #home{
   display: inline-block;
   cursor: pointer;
+  padding: 10px;
+  justify-content: left;
 }
 /* Navigation */
 #nav{
