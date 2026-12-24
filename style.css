@@ -9,9 +9,9 @@ background: -moz-linear-gradient(to right, #a6e77d, #75bfdf);
 text-decoration: none;
 }
 #mainContainer{
-  width: 100vw;
-  height: 100vh;
+  width: 100%;
   background-image: linear-gradient(to right, #a6e77d, #75bfdf);
+  padding: 23px;
 }
 
 #mainContainer h1{
@@ -39,8 +39,12 @@ text-decoration: none;
 
 /* Header */
 #headContainer{
-  width: 100%;
-  /* background-color: #e3e6e9; */
+  margin-bottom: 10px;
+  width: 90%;
+  margin-left: 4%;
+/* border-radius: 30px; */
+border-bottom-right-radius: 50%;
+border-top-left-radius: 50%;
 display: flex;
  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 
@@ -48,8 +52,8 @@ display: flex;
 
 }
 #headContainer img{
-  width: 20%;
-  height: 20%;
+  width: 180px;
+  height:180px;
   border-radius: 50%;
  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.7);
 }
@@ -66,15 +70,16 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
 #home{
- 
-  display: inline-block;
+ background-image: linear-gradient(to left, rgb(91, 91, 217),rgb(121, 121, 137),#c3f9ad);
+  display: block;
   cursor: pointer;
-  padding: 10px;
+  padding: 5px;
   justify-content: left;
+  border-radius: 8px;
 }
 #home img{
   padding: 8px;
-  width: 60px;
+  width: 40px;
 }
 .homeText{
   margin-left: 10px;
@@ -83,9 +88,10 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 /* Navigation */
 #nav{
+  width: 100%;
   display: flex;
   justify-content: center;
-  gap: 10px;
+  gap: 7px;
   padding: 10px;
   margin-bottom: 10px;
   background-color: #d1d1d1;
@@ -94,9 +100,10 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
    /* background-image: linear-gradient(to right, #b8ea9a, #b4d7e6, #f9f9f9); */
       background-image: linear-gradient(to right, #3d682f, #5c5f60, #988e8e);
    color: white;
+     border-radius: 8px;
 }
 #nav button{
-  /* background-color: #f2c0c0; */
+  
    background-image: linear-gradient(to right, #b8ea9a, #b4d7e6, #f9f9f9);
   border: none;
   border-radius: 5px;
@@ -114,7 +121,6 @@ text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 /* Card */
 #card{
   width: 80%;
-  height: 80%;
   margin-left: 10%;
 margin-top: 10px;
 margin-bottom: 10px;
@@ -143,15 +149,17 @@ justify-content: center;
 
 
 #footer{
+  width: 100%;
   text-align: center;
   margin-top: 10px;
-  padding: 20px;
+  padding: 8px;
   font-size: 1.1rem;
   font-weight: bold;
   background-color: #d1d1d1;
   box-shadow: 0 -2px 4px rgba(0, 0, 0, 0.5);
    background-image: linear-gradient(to right, #3d682f, #5c5f60, #988e8e);
    color: white;
+     border-radius: 8px;
 }
 
 
@@ -159,10 +167,9 @@ justify-content: center;
   #mainContainer{
     display: flex;
     flex-direction: column;
-    /* align-items: center; */
-    /* justify-content: center; */
     width: 100vw;
-    height: 100vh;
+      font-size: 1rem;
+      font-size: 1rem;
   }
   #headContainer #heading{
     font-size: 1rem;
@@ -171,8 +178,8 @@ justify-content: center;
     font-size: 1rem;
   }
   #headContainer img{
-    width: 25vw;
-    height: 25vh;
+    width: 150px;
+    height: 150px;
   }
 
   #nav{
@@ -182,12 +189,12 @@ justify-content: center;
     margin-top: 10px;
     padding: 20px;
     align-content: center;
+    display: none;
   }
-   #home{
-    display: block;
-    width: 40px;
-    
-  }
+#home img{
+  padding: 8px;
+  width: 40px;
+}
   #home:hover{
     cursor:pointer;
   }
@@ -195,21 +202,27 @@ justify-content: center;
     display: none;
   }
   #card h2 p{
-   font-size: 0.6rem;
+   font-size: 0.2rem;
     padding: 20px;
   
-    text-align: justify;
-    align-items: center;
+    /* text-align: justify;
+    align-items: center; */
 
   }
   #card{
-   font-size: 0.6rem;
+   /* font-size: 0.2rem; */
     padding: 20px;
      width: 80%;
     text-align: center;
     align-items: center;
   
   }
+   .homeText{
+  font-size: 1rem;
+  margin: 0;
+  padding: 0;
+  margin-top:-10px;
+ } 
 }
 @media screen and (max-width:450px) {
   #mainContainer{
@@ -218,8 +231,8 @@ justify-content: center;
     /* align-items: center; */
   }
   #mainContainer img{
-    width: 30vw;
-    height: 30vh;
+    width:100px;
+    height: 100px;
   }
   #mainContainer h1{
     font-size: 2rem;
@@ -241,7 +254,17 @@ justify-content: center;
     /* align-items: center; */
 
   }
-  
+  #home img{
+  padding: 8px;
+  width: 40px;
+  margin-left: -10px;
+}
+   .homeText{
+  font-size: 0.7rem;
+  margin: 0;
+  padding: 0;
+  margin-top:-40px;
+ } 
 }
 
 @media screen and (max-width:250px) {
@@ -251,8 +274,8 @@ justify-content: center;
     /* align-items: center; */
   }
   #mainContainer img{
-    width: 40%;
-    height: 40%;
+    width: 100px;
+    height: 100px;
   }
   #mainContainer h1{
     font-size: 2rem;
@@ -270,12 +293,18 @@ justify-content: center;
     padding: 20px;
      width: 80%;
     text-align: center;
-    /* align-items: center; */
-/* margin-left: 20px; */
+
 
   }
-  #home img{
-    width: 40px;
-  }
-  
+#home img{
+  margin-left: 0;
+  padding: 8px;
+  width: 30px;
+}
+ .homeText{
+  font-size: 0.7rem;
+  margin: 0;
+  padding: 0;
+  margin-top:-20px;
+ } 
 }
